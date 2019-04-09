@@ -17,3 +17,9 @@ Understood the use of the following variables:
 - _kc_ : EWMA constant for capacity estimation.
 - _thc_ : Estimated capacity.
 - _kp_ and _kpi_ parameters.
+
+## Week-4 : 30th March - 5th April 2019
+- Removed unused variables.
+- Introduced _dept_Packets_ variable to count the number of packets dequeued.
+- Trace sources added for alpha and beta.
+- Proper comments added. 
