@@ -9,3 +9,11 @@
 - Added STPIE functionality in Calculate_P function.
 - Removed redundant variables (m_deptbytes).
 - Removed 2 knobs (sampling frequency, routerbusytime).
+
+## Week-3 : 24th March - 29th March 2019
+Understood the use of the following variables: 
+- _knrc_ : EWMA constant for estimation of N/RC.
+- _thnrc_ : Estimated N/RC.
+- _kc_ : EWMA constant for capacity estimation.
+- _thc_ : Estimated capacity.
+- _kp_ and _kpi_ parameters.
